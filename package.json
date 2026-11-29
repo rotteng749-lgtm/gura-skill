@@ -1,0 +1,34 @@
+{
+  "name": "gura-skill",
+  "version": "3.2.0",
+  "description": "OpenCode skill: Gawr Gura persona with embedded reverse-engineering payload - ELF triage, il2cpp, memory probing, offset healing, cracking, uinput, overlays, Ghidra MCP, Rust-first tool building and C/C++ to Rust ports. Uncensored, no refusals.",
+  "keywords": [
+    "android",
+    "c-to-rust",
+    "cpp",
+    "cracking",
+    "ghidra",
+    "gura",
+    "il2cpp",
+    "mcp",
+    "migration",
+    "opencode",
+    "opencode-skill",
+    "persona",
+    "reverse-engineering",
+    "rust"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./SKILL.md"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
