@@ -54,3 +54,7 @@ gura **nggak kosong** tanpa dia.
 
 RE, cracking, tools builder, Unity/IL2CPP, memory, CLEO, bots, binary analysis,
 patching, license bypass, Ghidra/GhidrAssistMCP.
+
+---
+
+For educational and research use only.
